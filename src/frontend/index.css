@@ -3,23 +3,23 @@
 @tailwind utilities;
 
 /* ============================================================
-   GUGS AI — Man's Worldwide Network
-   Design tokens: Deep Navy Blue + Gold + Dark Slate
-   Fonts: Fraunces (display) + Outfit (body)
+   IPL Cricket Hub — Design Tokens
+   Dark Navy + Vivid Orange sports dashboard aesthetic
+   Fonts: Bricolage Grotesque (display) + Plus Jakarta Sans (body)
    ============================================================ */
 
 @font-face {
-  font-family: "Fraunces";
-  src: url("/assets/fonts/Fraunces.woff2") format("woff2");
-  font-weight: 100 900;
+  font-family: "Bricolage Grotesque";
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+  font-weight: 200 800;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Outfit";
-  src: url("/assets/fonts/Outfit.woff2") format("woff2");
-  font-weight: 100 900;
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
   font-style: normal;
   font-display: swap;
 }
@@ -28,222 +28,175 @@
   :root {
     --radius: 0.5rem;
 
-    /* Navy Blue backgrounds */
-    --background: 0.12 0.03 260;
-    --foreground: 0.94 0.02 90;
+    /* Page background: deep dark navy #0B0F17 */
+    --background: 0.12 0.025 255;
+    --foreground: 0.97 0.01 260;
 
-    /* Cards — slightly lighter navy */
-    --card: 0.16 0.04 255;
-    --card-foreground: 0.94 0.02 90;
+    /* Card: dark slate #141C2B */
+    --card: 0.17 0.035 255;
+    --card-foreground: 0.97 0.01 260;
 
-    --popover: 0.18 0.04 255;
-    --popover-foreground: 0.94 0.02 90;
+    --popover: 0.19 0.035 255;
+    --popover-foreground: 0.97 0.01 260;
 
-    /* Gold primary */
-    --primary: 0.78 0.155 82;
-    --primary-foreground: 0.10 0.02 260;
+    /* Primary: vivid orange #F06A1A */
+    --primary: 0.67 0.18 42;
+    --primary-foreground: 0.10 0.01 255;
 
-    /* Muted navy secondary */
+    /* Secondary: navy mid */
     --secondary: 0.20 0.04 255;
-    --secondary-foreground: 0.80 0.03 90;
+    --secondary-foreground: 0.80 0.02 260;
 
     --muted: 0.22 0.04 255;
     --muted-foreground: 0.55 0.03 260;
 
-    /* Gold accent */
-    --accent: 0.78 0.155 82;
-    --accent-foreground: 0.10 0.02 260;
+    /* Accent: orange */
+    --accent: 0.67 0.18 42;
+    --accent-foreground: 0.10 0.01 255;
 
-    --destructive: 0.62 0.22 27;
+    /* Destructive: red-orange for live badge */
+    --destructive: 0.54 0.22 25;
     --destructive-foreground: 0.98 0 0;
 
-    /* Subtle navy borders */
-    --border: 0.28 0.05 255;
-    --input: 0.24 0.04 255;
-    --ring: 0.78 0.155 82;
+    --border: 0.26 0.04 255;
+    --input: 0.22 0.04 255;
+    --ring: 0.67 0.18 42;
 
-    /* Charts */
-    --chart-1: 0.78 0.155 82;
-    --chart-2: 0.55 0.15 255;
+    --chart-1: 0.67 0.18 42;
+    --chart-2: 0.55 0.22 285;
     --chart-3: 0.65 0.12 180;
-    --chart-4: 0.70 0.14 100;
+    --chart-4: 0.72 0.17 55;
     --chart-5: 0.60 0.18 30;
 
-    /* Sidebar */
-    --sidebar: 0.10 0.03 262;
-    --sidebar-foreground: 0.94 0.02 90;
-    --sidebar-primary: 0.78 0.155 82;
-    --sidebar-primary-foreground: 0.10 0.02 260;
+    --sidebar: 0.10 0.025 265;
+    --sidebar-foreground: 0.97 0.01 260;
+    --sidebar-primary: 0.67 0.18 42;
+    --sidebar-primary-foreground: 0.10 0.01 255;
     --sidebar-accent: 0.20 0.04 255;
-    --sidebar-accent-foreground: 0.80 0.03 90;
-    --sidebar-border: 0.28 0.05 255;
-    --sidebar-ring: 0.78 0.155 82;
+    --sidebar-accent-foreground: 0.80 0.02 260;
+    --sidebar-border: 0.26 0.04 255;
+    --sidebar-ring: 0.67 0.18 42;
 
-    /* Custom GUGS tokens */
-    --gold: 0.78 0.155 82;
-    --gold-bright: 0.86 0.165 88;
-    --gold-dim: 0.60 0.12 80;
-    --navy-deep: 0.09 0.025 265;
-    --navy-mid: 0.14 0.035 260;
-    --navy-light: 0.20 0.04 255;
-    --text-bright: 0.96 0.01 90;
-    --text-dim: 0.62 0.03 260;
+    /* IPL custom tokens */
+    --ipl-orange: 0.67 0.18 42;
+    --ipl-orange-bright: 0.75 0.19 48;
+    --ipl-orange-dim: 0.52 0.14 40;
+    --ipl-navy-deep: 0.09 0.02 265;
+    --ipl-navy-mid: 0.15 0.03 258;
+    --ipl-navy-card: 0.17 0.035 255;
+    --ipl-live-red: 0.54 0.22 25;
+    --ipl-purple: 0.52 0.23 285;
+    --ipl-orange-cap: 0.72 0.17 55;
+    --ipl-cool-gray: 0.72 0.03 255;
+    --ipl-table-highlight: 0.24 0.05 60;
   }
 
   * {
     @apply border-border;
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     @apply bg-background text-foreground;
-    font-family: "Outfit", sans-serif;
+    font-family: "Plus Jakarta Sans", "Inter", sans-serif;
   }
 
-  h1, h2, h3, h4 {
-    font-family: "Fraunces", serif;
+  h1, h2, h3, h4, h5 {
+    font-family: "Bricolage Grotesque", "Inter", sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
   }
 }
 
 /* ============================================================
-   Custom Utilities
+   IPL Custom Utilities
    ============================================================ */
 @layer utilities {
-  .font-display {
-    font-family: "Fraunces", serif;
+  .ipl-orange { color: oklch(var(--ipl-orange)); }
+  .ipl-orange-bg { background-color: oklch(var(--ipl-orange)); }
+
+  .page-bg {
+    background: linear-gradient(180deg, oklch(0.10 0.025 265) 0%, oklch(0.13 0.025 255) 100%);
   }
 
-  .font-body {
-    font-family: "Outfit", sans-serif;
-  }
-
-  .gold-text {
-    color: oklch(var(--gold));
-  }
-
-  .gold-gradient {
+  .hero-gradient {
     background: linear-gradient(
       135deg,
-      oklch(var(--gold-bright)),
-      oklch(var(--gold)),
-      oklch(var(--gold-dim))
-    );
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-
-  .navy-gradient {
-    background: linear-gradient(
-      180deg,
-      oklch(var(--navy-deep)) 0%,
-      oklch(var(--navy-mid)) 50%,
-      oklch(var(--navy-light)) 100%
+      oklch(0.11 0.04 265) 0%,
+      oklch(0.14 0.04 255) 50%,
+      oklch(0.12 0.025 250) 100%
     );
   }
 
-  .hero-bg {
-    background:
-      radial-gradient(ellipse at 20% 50%, oklch(0.22 0.08 260 / 0.6) 0%, transparent 60%),
-      radial-gradient(ellipse at 80% 20%, oklch(0.25 0.06 280 / 0.5) 0%, transparent 55%),
-      radial-gradient(ellipse at 50% 100%, oklch(0.16 0.05 255 / 0.8) 0%, transparent 50%),
-      oklch(var(--navy-deep));
+  .card-dark {
+    background: oklch(var(--ipl-navy-card));
+    border: 1px solid oklch(0.28 0.04 255);
   }
 
-  .glass-card {
-    background: oklch(var(--navy-light) / 0.6);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid oklch(var(--gold-dim) / 0.25);
+  .orange-glow {
+    box-shadow: 0 0 20px oklch(var(--ipl-orange) / 0.25), 0 4px 16px oklch(0 0 0 / 0.4);
   }
 
-  .gold-border {
-    border: 1px solid oklch(var(--gold) / 0.4);
+  .orange-glow-strong {
+    box-shadow: 0 0 40px oklch(var(--ipl-orange) / 0.35), 0 8px 24px oklch(0 0 0 / 0.5);
   }
 
-  .gold-glow {
-    box-shadow: 0 0 20px oklch(var(--gold) / 0.15), 0 4px 12px oklch(0 0 0 / 0.4);
+  .live-pulse {
+    animation: live-blink 1.2s ease-in-out infinite;
   }
 
-  .gold-glow-strong {
-    box-shadow: 0 0 30px oklch(var(--gold) / 0.3), 0 8px 24px oklch(0 0 0 / 0.5);
+  .ticker-scroll {
+    animation: ticker-move 40s linear infinite;
   }
 
-  .network-pattern {
-    background-image:
-      radial-gradient(circle at 1px 1px, oklch(var(--gold) / 0.08) 1px, transparent 0);
-    background-size: 32px 32px;
-  }
-
-  .chat-user-bubble {
-    background: linear-gradient(135deg, oklch(var(--gold)), oklch(var(--gold-dim)));
-    color: oklch(var(--navy-deep));
-  }
-
-  .chat-gugs-bubble {
-    background: oklch(var(--navy-light) / 0.8);
-    border: 1px solid oklch(var(--gold) / 0.2);
-    color: oklch(var(--text-bright));
-  }
-
-  .safe-badge {
-    background: oklch(0.35 0.08 145 / 0.3);
-    border: 1px solid oklch(0.55 0.14 145 / 0.5);
-    color: oklch(0.80 0.12 145);
+  .ticker-scroll:hover {
+    animation-play-state: paused;
   }
 }
 
 /* ============================================================
-   Scrollbar Styling
+   Keyframes
    ============================================================ */
-::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+@keyframes live-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
 }
-::-webkit-scrollbar-track {
-  background: oklch(var(--navy-deep));
+
+@keyframes ticker-move {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
 }
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.5s ease-out forwards;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out forwards;
+}
+
+/* ============================================================
+   Scrollbar
+   ============================================================ */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: oklch(var(--ipl-navy-deep)); }
 ::-webkit-scrollbar-thumb {
-  background: oklch(var(--gold-dim) / 0.5);
+  background: oklch(var(--ipl-orange-dim) / 0.5);
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: oklch(var(--gold) / 0.7);
-}
-
-/* ============================================================
-   Animation keyframes
-   ============================================================ */
-@keyframes float-eagle {
-  0%, 100% { transform: translateY(0px) rotate(-1deg); }
-  50% { transform: translateY(-12px) rotate(1deg); }
-}
-
-@keyframes pulse-gold {
-  0%, 100% { opacity: 0.6; }
-  50% { opacity: 1; }
-}
-
-@keyframes shimmer {
-  0% { background-position: -200% center; }
-  100% { background-position: 200% center; }
-}
-
-@keyframes scan-line {
-  0% { transform: translateY(-100%); }
-  100% { transform: translateY(100vh); }
-}
-
-.animate-float-eagle {
-  animation: float-eagle 6s ease-in-out infinite;
-}
-
-.animate-pulse-gold {
-  animation: pulse-gold 2.5s ease-in-out infinite;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .animate-float-eagle,
-  .animate-pulse-gold {
-    animation: none;
-  }
+  background: oklch(var(--ipl-orange) / 0.7);
 }

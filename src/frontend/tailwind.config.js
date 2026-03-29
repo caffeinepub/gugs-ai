@@ -10,15 +10,13 @@ export default {
     container: {
       center: true,
       padding: "2rem",
-      screens: {
-        "2xl": "1400px",
-      },
+      screens: { "2xl": "1400px" },
     },
     extend: {
       fontFamily: {
-        display: ["Fraunces", "serif"],
-        body: ["Outfit", "sans-serif"],
-        sans: ["Outfit", "sans-serif"],
+        display: ["Bricolage Grotesque", "Inter", "sans-serif"],
+        body: ["Plus Jakarta Sans", "Inter", "sans-serif"],
+        sans: ["Plus Jakarta Sans", "Inter", "sans-serif"],
       },
       colors: {
         border: "oklch(var(--border))",
@@ -71,13 +69,15 @@ export default {
           border: "oklch(var(--sidebar-border))",
           ring: "oklch(var(--sidebar-ring))",
         },
-        // GUGS custom tokens
-        gold: "oklch(var(--gold))",
-        "gold-bright": "oklch(var(--gold-bright))",
-        "gold-dim": "oklch(var(--gold-dim))",
-        "navy-deep": "oklch(var(--navy-deep))",
-        "navy-mid": "oklch(var(--navy-mid))",
-        "navy-light": "oklch(var(--navy-light))",
+        "ipl-orange": "oklch(var(--ipl-orange))",
+        "ipl-orange-bright": "oklch(var(--ipl-orange-bright))",
+        "ipl-orange-dim": "oklch(var(--ipl-orange-dim))",
+        "ipl-navy-deep": "oklch(var(--ipl-navy-deep))",
+        "ipl-navy-mid": "oklch(var(--ipl-navy-mid))",
+        "ipl-navy-card": "oklch(var(--ipl-navy-card))",
+        "ipl-live-red": "oklch(var(--ipl-live-red))",
+        "ipl-purple": "oklch(var(--ipl-purple))",
+        "ipl-cool-gray": "oklch(var(--ipl-cool-gray))",
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -86,8 +86,8 @@ export default {
       },
       boxShadow: {
         xs: "0 1px 2px 0 rgba(0,0,0,0.05)",
-        gold: "0 0 20px oklch(var(--gold) / 0.15), 0 4px 12px oklch(0 0 0 / 0.4)",
-        "gold-strong": "0 0 30px oklch(var(--gold) / 0.3), 0 8px 24px oklch(0 0 0 / 0.5)",
+        orange: "0 0 20px oklch(var(--ipl-orange) / 0.25), 0 4px 16px oklch(0 0 0 / 0.4)",
+        "orange-strong": "0 0 40px oklch(var(--ipl-orange) / 0.35), 0 8px 24px oklch(0 0 0 / 0.5)",
       },
       keyframes: {
         "accordion-down": {
